@@ -84,3 +84,8 @@ npm test
 ## Repositório do back-end
 
 A API Spring Boot que este projeto consome fica em outro repositório: https://github.com/alvess29/sistema_livros_backend.
+
+## Documentação
+
+- [Documentação do projeto (PDF)](docs/documentacao-projeto-biblioteca.pdf)
+- [Documentação do projeto (DOCX)](docs/documentacao-projeto-biblioteca.docx)
